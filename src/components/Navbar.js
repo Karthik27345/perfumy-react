@@ -5,11 +5,10 @@ function Navbar(){
         <h1>Perfumy</h1>
     
         <ul>
-            <li>
-               Home | </li>
-            <li>Products | </li>
-            <li><a href="#">About | </a></li>
-            <li><a href="#">Contact | </a></li>
+            <li>Home | </li>
+            <li>Products |</li>
+            <li>About |</li>
+            <li>Contact |</li>
         </ul>
         </nav>
   )
